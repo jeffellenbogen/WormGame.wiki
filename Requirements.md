@@ -1,0 +1,6 @@
+Initial State:
+
+
+Game play:
+
+
