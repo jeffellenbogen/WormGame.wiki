@@ -13,6 +13,6 @@ Score starts at 0 and goes up by 1 for each eaten egg
 
 ### WormStart
 Worm is spawned randomly within the middle 60% of the matrix with a length of 3 units (if head is 1 pixel, worm is 3 pixels long. if head is 2x2 pixels, worm would be 2x6 pixels, etc.)
-Worm is spawned with a starting direction and begins to move after 2 seconds...
-Worm can only move left or right compared to current direction.
-Worm grows by one unit for each egg eaten
+Worm is spawned with a head location, starting speed,and starting direction and begins to move after 2 seconds...
+Worm can only move left or right compared to current direction. Pushing forward or backward doesn't do anything. Worm continues moving in current direction at its current speed unless it hits a wall, eats an egg, or a key is pressed causing a left or right turn.
+Worm grows by one unit for each egg eaten and speed increases by 5%.
